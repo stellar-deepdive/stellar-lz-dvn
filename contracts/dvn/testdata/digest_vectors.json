@@ -1,0 +1,4 @@
+[
+  {"name":"no_arg_self_call","vid":7,"expiration":"1700000000","calls":[{"to":"CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC","func":"set_paused","args":[]}],"digest":"6ff8a02565d8e4cf4677e88b5ce6b69b8b34ecd5d53f3bd7d4323443e768f572"},
+  {"name":"attestation_verify","vid":7,"expiration":"1700000000","calls":[{"to":"CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC","func":"verify","args":[{"type":"address","value":"CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC"},{"type":"bytes","value":"a5a5a5a5a5a5a5a5"},{"type":"bytes","value":"4242424242424242424242424242424242424242424242424242424242424242"},{"type":"u64","value":"15"}]}],"digest":"13364d822dea971b51dc3881e5234279405ab8507c6b5866ad5bd5d15804828d"}
+]

@@ -1,0 +1,10 @@
+target/
+node_modules/
+dist/
+test_snapshots/
+*.log
+
+# Never commit signer or admin key material.
+.env
+*.secret
+secrets/

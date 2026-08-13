@@ -1,0 +1,38 @@
+{
+  "network": "testnet",
+  "networkPassphrase": "Test SDF Network ; September 2015",
+  "rpcUrl": "https://soroban-testnet.stellar.org",
+  "contracts": {
+    "dvn": {
+      "address": "CBOVNTB37QAKTWOJCWCFI2V4TOFE7RPO7LFQ44LTNXZPDMP3GQEDAGK4",
+      "wasmHash": "a751c64a5743b613cb4593843445254e419a57705476a8952db59b7b52382555",
+      "source": "contracts/dvn",
+      "config": {
+        "vid": 7,
+        "threshold": 2,
+        "signers": [
+          "1a642f0e3c3af545e7acbd38b07251b3990914f1",
+          "87f6433eae757df1f471bf9ce03fe32d751ff9a0",
+          "9f194fe2b1ce64942ce112febde35ed848262bf0"
+        ],
+        "admins": ["GAJVVTHOC7SMIVQ3YABI4M57JBE5CWE5Z4NBZBBDLTOZXTAPZXC6BO7P"],
+        "signerKeyProvenance": "DERIVED FROM TEST SEEDS 1,2,3 — publicly reproducible, testnet only"
+      }
+    },
+    "uln302": {
+      "address": "CC6A3VIPELT3Q7346HOQR5ZBJRSLNHS57RHNFZP3CKKD5WF2M4IRE2UQ",
+      "source": "LayerZero V2 Stellar reference build (contracts/dvn/testdata/uln302.wasm)",
+      "note": "Deployed by us for testing. Owner/endpoint/treasury all point at the deployer, which is sufficient for the verify path but NOT for commit_verification."
+    }
+  },
+  "attestation": {
+    "txHash": "946777e6eaaf0b23ca04e9684477a4229bebf000d3c62a26a807e24103d1697d",
+    "status": "SUCCESS",
+    "packetHeader": "0xa5 * 81",
+    "payloadHash": "4242424242424242424242424242424242424242424242424242424242424242",
+    "headerHash": "8ee6bf83e642fc9d4f05ac9b31f120ba7b1ecf6869077836c3e7db7e9d28fe95",
+    "confirmations": 15,
+    "quorumUsed": "2 of 3",
+    "verifiedBy": "uln302.confirmations(...) == 15, read back independently via stellar-cli"
+  }
+}
